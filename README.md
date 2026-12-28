@@ -1,6 +1,6 @@
 # How Many Symbols Does Private Best-Arm Identification Need?
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/private-best-arm-report-size.html) | [DOI](https://doi.org/10.5281/zenodo.25708495)
+[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/private-best-arm-report-size.html) | [DOI](https://doi.org/10.5281/zenodo.25708495)
 
 How many symbols must a locally private reward report contain to identify the best arm at nearly optimal sample cost?
 
