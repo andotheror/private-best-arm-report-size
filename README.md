@@ -1,11 +1,11 @@
 # How Many Symbols Does Private Best-Arm Identification Need?
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/private-best-arm-report-size.html) | [DOI](https://doi.org/10.5281/zenodo.25682741)
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/private-best-arm-report-size.html) | [DOI](https://doi.org/10.5281/zenodo.25708495)
 
-When each reward must be reported privately, how many symbols does a learner need to identify the best arm efficiently?
+How many symbols must a locally private reward report contain to identify the best arm at nearly optimal sample cost?
 
-For bounded rewards, the learner can choose both the arm and the reporting channel before each new observation. In the fixed-confidence limit, restricting reports to s symbols instead of allowing arbitrary locally private messages increases the worst instance-wise sample complexity ratio by a factor of order 1 + ε/s, where ε is the privacy budget and s is at least two. Two arms already exhibit this penalty. On finite reward grids, randomized response on ordered intervals with a revealed choice of partition attains the two-arm optimum and comes within a factor of two for more arms.
+When each report uses at most s symbols and the privacy budget is ε, the worst sample cost relative to unrestricted private reporting grows as 1 + ε/s. Two arms suffice to witness this loss even when the learner designs a new private channel after every observation. A separate result treats a single compression scheme required to preserve the Kullback–Leibler divergence of every pair of input laws. For exp(ε) ≥ 3 the optimal worst fractional loss is of order min{1, √(exp(ε)/s)}. Matching bounds also quantify how accurately a short public-randomness protocol can simulate the original channel.
 
-Keywords: best-arm identification, local differential privacy, fixed confidence, private bandits, one-bit feedback, sequential experimental design
+Keywords: local differential privacy, best-arm identification, channel compression, KL divergence, communication constraints
 
 [Supplementary material](supplement.zip)
